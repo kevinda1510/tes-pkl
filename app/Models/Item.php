@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Item extends Model
+{
+    protected $fillable = [
+        'name',
+        'description',
+        'price',
+        'stock',
+        'available',
+    ];
+
+    protected $casts = [
+        'price' => 'integer',
+        'stock' => 'integer',
+        'available' => 'boolean',
+    ];
+}
